@@ -37,12 +37,13 @@
     border: 10px solid #fff6ee;
     box-shadow: 0 0 20px #000000;
     transform: translate(-50%, -50%);
+    background: linear-gradient(45deg, #e89ec8aa 0%, #8ed4f0);
 }
 
 .modal-wrap .modal img{
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     border-radius: 10px;
     object-position: center;
 }
